@@ -1,4 +1,4 @@
-The name of the repo shouldn't contain some specific implementation(e.g. Eureka - [discovery] better to use).
+The name of the repo shouldn't contain some specific implementation(e.g. Eureka, better to use - [discovery]).
 The last word in the name should be the word service, e.g.: ***-service.
 Full example - [discovery-service]
 
